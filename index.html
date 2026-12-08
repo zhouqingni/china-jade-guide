@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国の玉と数珠図鑑</title>
+<meta name="claude:search" content="中国で愛される玉・宝石・数珠を日本語で紹介するビジュアル図鑑。和田玉と翡翠の違い、今の中国で若い世代がライブ配信で玉を買う様子、バングルの形と圏口（内径）の目安計算、南紅瑪瑙・トルコ石・赤珊瑚・水晶などの色石、金剛菩提や小葉紫檀の盤玩を図で解説します。深い緑のビロードのトレイに並んだバングルと数珠、配信画面のスマホのイラストが目印のジュエリー入門ページ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning; calm and elegant, a jeweller explaining to a curious Japanese friend
+   IDEA a jeweller's velvet specimen tray and the printed catalogue (図鑑) that goes with it
+   PICTURE the tray: five jade bangles and five bead bracelets in recessed slots, each linking to its entry
+   COLOUR deep jade-ink velvet #0f2722, white paper, jade green #2b7a55, vermilion seal #c3301c
+   TYPE Shippori Mincho B1 display + Zen Kaku Gothic New text; Noto Serif SC for Chinese terms
+   LAYOUT laptop: title and market figures across the top, tray full width beneath; phone: title, tray, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1412);--ink:light-dark(#16201c,#e4ece7);--mute:light-dark(#56635c,#a2b1a8);--line:light-dark(#dde4df,#26332e);--panel:light-dark(#f1f5f1,#131d1a);--jade:light-dark(#2b7a55,#72c99d);--ver:light-dark(#c3301c,#ff8466)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.4vw,56px);font-weight:800;line-height:1.08}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+h3{font-size:22px;font-weight:600;margin-top:44px}
+p{margin:.6em 0}
+a{color:inherit}
+[lang=zh-CN]{font-family:"Noto Serif SC","Songti SC","STSong",serif}
+.zh{color:var(--mute);font-size:15px}
+.py{color:var(--mute);font-size:13px;font-style:italic;white-space:nowrap}
+.mute{color:var(--mute)}
+.small{font-size:14px;color:var(--mute)}
+.band{padding-block:clamp(40px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--panel)}
+.lead{max-width:44em;font-size:17px}
+.scroll-x{overflow-x:auto}
+nav{background:#0b1f1b;color:#e8f0eb;padding-inline:max(5vw,16px);z-index:5}
+nav .wrap{display:flex;gap:18px;align-items:center;min-height:54px}
+nav b{flex:none;font-family:"Shippori Mincho B1",serif;font-size:17px;white-space:nowrap}
+.scroll{overflow-x:auto;display:flex;gap:4px;scrollbar-width:none}
+.scroll a{flex:none;text-decoration:none;font-size:14px;padding:12px 10px;border-radius:8px;color:#c8d8cf}
+.scroll a:hover,.scroll a:focus-visible{background:#183a33;color:#fff;outline:none}
+@media(min-width:900px){nav{position:sticky;top:0}}
+.hero{background:radial-gradient(120% 90% at 50% 0%,#1f463c 0%,#0f2722 55%,#0a1c18 100%);color:#eef4ef;padding-top:clamp(28px,4vw,56px)}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+.top .lede{font-size:17px;color:#c5d6cc;max-width:34em;margin-top:16px}
+.mk h2{font-size:21px;font-weight:600;line-height:1.45;margin-bottom:12px}
+.mk h2 em{font-style:normal;color:#ffb3a1}
+.row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px;padding:4px 0}
+.row i{display:block;height:14px;border-radius:2px;background:#6f9c88}
+.row.hi i{background:#ff8a72}
+.row.hi span{color:#fff;font-weight:700}
+.row b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mk .src{font-size:13px;color:#93ab9f;margin-top:10px}
+.tray{margin-top:clamp(22px,3vw,36px);border-radius:18px;padding:clamp(8px,1.8vw,22px);background:repeating-linear-gradient(45deg,rgba(255,255,255,.02) 0 2px,transparent 2px 5px),linear-gradient(#143329,#0a1f1a);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 30px 60px -30px rgba(0,0,0,.7);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1.4vw,16px)}
+.slot{display:flex;flex-direction:column;align-items:center;gap:4px;padding:clamp(6px,1.5vw,16px) 2px 10px;border-radius:12px;background:radial-gradient(circle at 50% 40%,#1a4037,#0c231e 72%);box-shadow:inset 0 3px 10px rgba(0,0,0,.6),inset 0 -1px 0 rgba(255,255,255,.05);text-decoration:none;color:#eef4ef}
+.slot:hover{background:radial-gradient(circle at 50% 40%,#22503f,#0e2823 72%)}
+.slot:focus-visible{outline:2px solid #9fe0bf;outline-offset:2px}
+.slot svg{width:100%;max-width:150px;aspect-ratio:1;filter:drop-shadow(0 7px 5px rgba(0,0,0,.5))}
+.slot b{font-size:clamp(13px,1.5vw,16px);line-height:1.3;text-align:center}
+.slot small{font-size:13px;color:#9fbaad;line-height:1.2;text-align:center}
+.cap{font-size:13px;color:#93ab9f;margin:12px 0 0;padding-bottom:8px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.alt .card{background:var(--bg)}
+.saying{font-size:clamp(24px,2.6vw,30px);font-weight:700;line-height:1.3;color:var(--jade)}
+.kana{font-size:13px;color:var(--mute);margin:4px 0 8px}
+table{border-collapse:collapse;width:100%;margin-top:18px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:700;font-size:14px;color:var(--mute)}
+td:first-child{font-weight:700;white-space:nowrap}
+.note{border-left:3px solid var(--ver);padding:12px 16px;background:var(--panel);border-radius:0 10px 10px 0;margin-top:22px;max-width:52em}
+.alt .note{background:var(--bg)}
+.note b{color:var(--ver)}
+.tex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.tex div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:center}
+.cab{display:block;width:110px;aspect-ratio:1.25;border-radius:50%;box-shadow:0 10px 18px -8px rgba(0,0,0,.4)}
+.cab.h{background:radial-gradient(70% 55% at 40% 32%,rgba(255,255,255,.85),rgba(255,255,255,0) 60%),radial-gradient(circle at 50% 60%,#f3eedf,#d4c9a8)}
+.cab.f{background:radial-gradient(14% 10% at 36% 26%,#fff 0 45%,rgba(255,255,255,0) 100%),radial-gradient(circle at 45% 40%,#5fd08a,#0f7a3c 60%,#05461f)}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px;margin-top:18px}
+.chip i{display:block;height:58px;border-radius:10px;box-shadow:inset 0 -6px 12px rgba(0,0,0,.12)}
+.chip b{display:block;font-size:15px;margin-top:6px}
+.chip span{display:block;font-size:13px;color:var(--mute);line-height:1.4}
+.ore svg{width:100%;height:84px}
+.ore b{font-size:17px}
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.lv{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.lv .see{position:relative;height:96px;background:repeating-linear-gradient(0deg,#1d2b25 0 3px,#fff 3px 14px)}
+.lv .see::after{content:"";position:absolute;inset:0;background:rgba(214,238,224,var(--a));backdrop-filter:blur(var(--bl))}
+.lv div:last-child{padding:10px 12px;font-size:14px}
+.lv b{font-size:16px;display:block}
+.abc b{font-size:20px;font-family:"Shippori Mincho B1",serif}
+.shape svg{width:100%;height:110px}
+.shape .lab{display:grid;grid-template-columns:1fr 1fr;font-size:13px;color:var(--mute);text-align:center;margin-top:-4px}
+.shape h4{font-size:18px;margin:10px 0 0}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:22px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.calc ol{padding-left:1.3em;margin:8px 0 18px}
+label{font-weight:700;display:block}
+input[type=range]{width:100%;height:44px;accent-color:var(--jade);margin:4px 0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg button,.mat button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true],.mat button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:var(--bg)}
+button:focus-visible{outline:2px solid var(--ver);outline-offset:2px}
+.res{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center}
+.res svg{width:150px;height:150px}
+.big{font-family:"Shippori Mincho B1",serif;font-size:clamp(40px,6vw,64px);font-weight:800;line-height:1;white-space:nowrap;color:var(--jade)}
+.big small{font-size:22px}
+.stone .sw{display:flex;gap:10px;margin-bottom:10px}
+.stone .sw figure{margin:0;text-align:center;font-size:13px;color:var(--mute);line-height:1.3}
+.stone .sw svg{width:52px;height:52px;display:block;margin:0 auto 4px}
+.stone h3,.wood h3{margin:0;font-size:21px}
+.stone dl,.wood dl{margin:10px 0 0;font-size:15px}
+.stone dt,.wood dt{font-weight:700;font-size:13px;color:var(--jade);margin-top:10px}
+.stone dt.w{color:var(--ver)}
+.stone dd,.wood dd{margin:2px 0 0}
+.pan{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:24px}
+.pan svg{width:100%;max-width:380px;aspect-ratio:1;display:block;margin:0 auto}
+.mat{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.stage{font-family:"Shippori Mincho B1",serif;font-size:26px;font-weight:600;margin-top:8px}
+.wood .head{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center}
+.wood .head svg{width:56px;height:56px}
+.check{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.check li{position:relative;padding-left:34px}
+.check li::before{content:"";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#bfe9d1,#2b7a55 70%)}
+.check b{display:block}
+footer{background:#0b1f1b;color:#c5d6cc;font-size:14px}
+footer a{color:#e8f0eb}
+footer ul{padding-left:1.2em;margin:10px 0}
+.night{background:radial-gradient(120% 90% at 50% 0%,#1f463c 0%,#0f2722 55%,#0a1c18 100%);color:#eef4ef}
+.night .lead{color:#c5d6cc}
+.night a{color:#bfe9d1}
+.now{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;margin-top:30px}
+.phone{width:100%;max-width:290px;margin:0 auto;aspect-ratio:9/18.5;border-radius:38px;padding:10px;background:#050c0a;box-shadow:0 0 0 2px #2c4a42,0 30px 60px -20px rgba(0,0,0,.8)}
+.scr{position:relative;height:100%;border-radius:30px;overflow:hidden;background:radial-gradient(circle at 50% 36%,#2b423b,#0a1311 72%)}
+.scr svg{position:absolute;top:7%;left:0;width:100%;aspect-ratio:1}
+.live{position:absolute;top:14px;left:12px;right:12px;font-size:13px;display:flex;gap:8px;align-items:center;color:#e8f0eb}
+.live b{background:#e0352b;color:#fff;border-radius:4px;padding:0 7px;font-size:13px}
+.cm{position:absolute;left:10px;right:34px;bottom:70px;list-style:none;margin:0;padding:0;display:grid;gap:6px;justify-items:start}
+.cm li{background:rgba(0,0,0,.5);border-radius:12px;padding:3px 10px;font-size:13px;line-height:1.45;color:#fff}
+.cm b{color:#ffd58a;margin-right:6px;font-weight:500}
+.buy{position:absolute;left:10px;right:10px;bottom:12px;display:flex;gap:8px;align-items:center;background:#fff;color:#16201c;border-radius:12px;padding:8px 10px;font-size:13px;line-height:1.35}
+.buy span{flex:1}
+.buy i{font-style:normal;background:#e0352b;color:#fff;border-radius:999px;padding:6px 12px;white-space:nowrap}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:14px 22px}
+.fg{border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+.fg .n{font-family:"Shippori Mincho B1",serif;font-size:clamp(34px,4vw,44px);font-weight:800;line-height:1.1;color:#ffb3a1;white-space:nowrap}
+.fg p{margin:4px 0 0;font-size:15px}
+.fg small{display:block;font-size:13px;color:#93ab9f;margin-top:4px}
+.night h3{margin-top:30px}
+.night .note{background:rgba(255,255,255,.06)}
+.night .note b{color:#ffb3a1}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.calc,.pan,.tex,.check,.now{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid3,.grid2{grid-template-columns:minmax(0,1fr)}.hero .wrap{display:flex;flex-direction:column}.tray{order:2}.mk{order:3;margin-top:28px}.top{display:contents}.top>div:first-child{order:1}.slot small{display:none}.cap{order:2}.tex div{grid-template-columns:84px minmax(0,1fr)}.cab{width:84px}.res{grid-template-columns:88px minmax(0,1fr);gap:12px}.res svg{width:88px;height:88px}.big small{font-size:16px}.row{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 3em}
+table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute);font-weight:400}.stack td:first-child::before{display:none}}
+@media(prefers-reduced-motion:no-preference){.bd{transition:fill .35s}}
+</style>
+</head>
+<body>
+<nav aria-label="目次"><div class="wrap"><b>玉と数珠の図鑑</b><div class="scroll">
+<a href="#why">なぜ玉？</a><a href="#now">いまの玉</a><a href="#jade">和田玉と翡翠</a><a href="#shape">バングルの形</a><a href="#stones">色石・宝石</a><a href="#beads">数珠と盤玩</a><a href="#words">用語</a><a href="#buy">買うとき</a></div></div></nav>
+
+<header class="hero band" style="padding-bottom:28px">
+<div class="wrap">
+<div class="top">
+<div>
+<h1>中国の玉と数珠の図鑑</h1>
+<p class="lede">和田玉や翡翠のバングルから、南紅瑪瑙・トルコ石・赤珊瑚、菩提樹の実の数珠まで。中国で長く愛されてきた石と、その選び方・楽しみ方を、日本の言葉で案内します。</p>
+</div>
+<div class="mk">
+<h2>中国でいちばん売れる宝飾品は金。2番目が<em>玉</em>で、ダイヤモンドの約2倍です。</h2>
+<div id="mkt"></div>
+<p class="src">中国の宝飾品市場の構成（2024年、販売額 約7,800億元）。中国珠宝玉石首饰行业协会の年次報告より（JNA誌の要約）。</p>
+</div>
+</div>
+<div class="tray" id="tray"></div>
+<p class="cap">トレイの石を押すと、その解説へ移動します。色や形はイメージです。</p>
+</div>
+</header>
+
+<section class="band" id="why"><div class="wrap">
+<h2>中国人が玉を選ぶ理由</h2>
+<p class="lead">中国では新石器時代から、玉は祭祀や権威の象徴でした。「玉」は単なるきれいな石ではなく、人柄や家族の幸せを託すもの。日本の勾玉（まがたま）に近い感覚が、今も日常に残っていると考えると分かりやすいかもしれません。</p>
+<div class="grid3">
+<div class="card"><div class="saying" lang="zh-CN">君子比德于玉</div><div class="kana">くんしは とくを ぎょくに ひす</div><p>『礼記』の言葉。温かくしっとりした手触り、割れにくい粘り強さなど、玉の性質を立派な人の徳にたとえました。</p></div>
+<div class="card"><div class="saying" lang="zh-CN">黄金有价玉无价</div><div class="kana">おうごんに あたいあり、ぎょくに あたいなし</div><p>金には毎日の相場がありますが、玉は一点ごとに色も質も違い、同じものは二つとない。値段では測れない、という意味です。</p></div>
+<div class="card"><div class="saying" lang="zh-CN">人养玉，玉养人</div><div class="kana">ひとは ぎょくを やしない、ぎょくは ひとを やしなう</div><p>毎日着けると艶が増し（人が玉を育てる）、玉は持ち主を守る（玉が人を育てる）。バングルが割れたら「身代わりになってくれた」と考えます。</p></div>
+</div>
+<h3>日本と中国、ジュエリーの「当たり前」の違い</h3>
+<div class="scroll-x"><table class="stack"><thead><tr><th>テーマ</th><th>日本でよくある</th><th>中国でよくある</th></tr></thead><tbody id="cmp"></tbody></table></div>
+<div class="note"><b>スワロフスキーや水晶と比べると？</b><br>スワロフスキーはクリスタルガラス、つまり人工のガラスです。中国でもおしゃれなアクセサリーとして人気ですが、家宝や資産として選ぶものではありません。天然の水晶は若い世代に「能量（パワー）手串」として人気があります（<a href="#stones">水晶の項目</a>）。それでも、一生ものとして買われ、受け継がれていくのは金と玉です。</div>
+</div></section>
+
+<section class="band night" id="now"><div class="wrap">
+<h2>玉は「昔の話」ではありません</h2>
+<p class="lead">今の中国では、玉もスマホで買うものになっています。日本のテレビ通販が、スマホの生中継になったところを想像してください。産地の店主がライトでバングルを照らし、見ている人がコメントで質問して、その場で買う。これが今いちばん勢いのある玉の買い方です。</p>
+<div class="now">
+<div>
+<div class="phone"><div class="scr">
+<div class="live"><b>LIVE</b>1.2万人が視聴中</div>
+<svg id="lvs" viewBox="0 0 200 200" aria-hidden="true"></svg>
+<ul class="cm"><li><b>小鹿</b>圏口いくつ？</li><li><b>玉迷</b>打灯して見せて！</li><li><b>阿青</b>この子、種がいいね</li><li><b>Momo</b>もう一回、裏側も</li></ul>
+<div class="buy"><span>3号 氷種・平安バングル<br>圏口56mm</span><i>購入</i></div>
+</div></div>
+<p class="cap" style="text-align:center">配信画面のイメージ。コメントは日本語訳です。</p>
+</div>
+<div>
+<div class="figs">
+<div class="fg"><div class="n">約75億元</div><p>雲南・瑞麗のライブ配信拠点10か所の売上（2023年）。日本円で1,000億円を超える規模です。</p><small>新華網、2024年4月</small></div>
+<div class="fg"><div class="n">2,000以上</div><p>広東・四会で活発に動く玉の配信アカウント。宅配便は1日約10万件。</p><small>四会市の発表、2024年11月</small></div>
+<div class="fg"><div class="n">44%</div><p>ネットで翡翠を買う人のうち、25〜34歳が占める割合。</p><small>2021年の翡翠業界の消費白書（報道での引用）</small></div>
+</div>
+<h3>産地から、毎晩の生中継</h3>
+<p>翡翠はミャンマー国境の町・雲南の瑞麗や、加工の町として知られる広東の四会から、毎晩のように配信されています。ライトを当てて透け方を見せる「打灯」や、原石をその場で切る「賭石（とせき）」の配信も人気。瑞麗では、配信拠点、店のカウンター、自宅、市場を歩きながらの「走播」など、売り方が7種類に分かれるそうです。和田玉も2018年ごろからライブ販売が広がりました。</p>
+<h3>若い人の「新しい玉」</h3>
+<p>細身の美人鐲や小さな和田玉のペンダントなど、毎日の服に合わせやすい軽いデザインが増えています。「新中式」と呼ばれる中国風のモダンな服に、玉のバングルや手串を合わせる着こなしも、SNSでよく見かけるようになりました。業界誌では、若い客層の関心が中高級の翡翠の需要を支えていると報じられています。</p>
+<h3>お寺の手串と、盤串ブーム</h3>
+<p>北京の雍和宮では、線香の灰を練り込んだガラスの手串を求めて、若者が列を作る光景が話題になりました。2000年代生まれが菩提の数珠やクルミを手で育てる「盤串」も流行し、「00後（2000年代生まれ）がクルミを盤玩しはじめた」と記事になるほど。ストレス解消やお守りの感覚で選ばれています。</p>
+<div class="note"><b>ブームの影で。</b>配信の勢いとともに、偽物や誇大広告のトラブルも増えています。瑞麗市は2026年4月、翡翠ライブ配信の虚偽宣伝や、やらせドラマ仕立てで売る「劇本帯貨」の取り締まりに乗り出しました。配信で買うときは<a href="#buy">買うときのチェックリスト</a>も見てください。</div>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="jade"><div class="wrap">
+<h2>二大「玉」：和田玉と翡翠</h2>
+<p class="lead">日本語ではどちらも「ジェード」「ひすい」と呼ばれがちですが、鉱物としてはまったく別の石です。中国では和田玉を「軟玉」、翡翠を「硬玉」と呼び分けます。</p>
+<div class="tex">
+<div><span class="cab h"></span><p><b>和田玉は「油脂光沢」</b><br>脂を薄くのばしたような、やわらかい艶。中国語で「温潤（あたたかく、しっとり）」と表現します。</p></div>
+<div><span class="cab f"></span><p><b>翡翠は「ガラス光沢」</b><br>光をきらりと返す、冴えた艶。透明感と鮮やかな緑が魅力です。</p></div>
+</div>
+<table class="stack"><thead><tr><th>項目</th><th>和田玉（わでんぎょく）</th><th>翡翠（ひすい）</th></tr></thead><tbody id="vs"></tbody></table>
+
+<h3 id="hetian">和田玉（ネフライト）</h3>
+<p class="lead">色の名前、原石の種類、そして産地（矿口）で値段が大きく変わります。白くて、脂のような艶（油性）が強いほど高価です。</p>
+<div class="chips" id="hc"></div>
+<p class="small">羊脂白は「羊の脂のような白」。和田玉の最高峰とされる色です。</p>
+<h3 style="font-size:19px;margin-top:30px">原石の4タイプ</h3>
+<div class="grid4" id="ore"></div>
+<p class="small">バングルは大きな塊から削り出すので、ほとんどが山料です。籽料のバングルはごく希少で高価になります。</p>
+<h3 style="font-size:19px;margin-top:30px">産地（矿口）による違い</h3>
+<table class="stack"><thead><tr><th>産地</th><th>中国での呼び名</th><th>特徴</th></tr></thead><tbody id="mine"></tbody></table>
+<div class="note"><b>「和田玉」は産地名ではありません。</b>中国の国家規格では、和田玉は透閃石（とうせんせき）という鉱物の名前です。ロシア産でも青海産でも「和田玉」と表示できるので、産地は別に確認しましょう。</div>
+
+<h3 id="feicui">翡翠（ジェダイト）</h3>
+<p class="lead">中国で流通する翡翠のほとんどはミャンマー産。評価は「種水（しゅすい）」と呼ばれる透明感ときめ、そして色で決まります。下の図は、同じ縞模様の上に置いたときの透け方のイメージです。</p>
+<div class="ladder" id="lad"></div>
+<div class="chips" id="fc"></div>
+<p class="small">墨翠は一見まっ黒ですが、強い光を当てると緑に透けます。飄花は透明な地に緑の模様が流れるもの。</p>
+<div class="grid3 abc" id="abc"></div>
+</div></section>
+
+<section class="band" id="shape"><div class="wrap">
+<h2>バングルの形と圏口（サイズ）</h2>
+<p class="lead">中国語でバングルは「镯子（ジュオズ）」。上から見た輪の形と、輪を切ったときの断面（条型）で呼び分けます。断面図は上が外側、下が手首側です。</p>
+<div class="grid3" id="shp"></div>
+<div class="calc">
+<div>
+<h3 style="margin:0">自分の圏口を測る</h3>
+<ol><li>親指を小指の付け根に寄せて、手をすぼめる（バングルを通すときの形）。</li><li>手のひらのいちばん幅の広いところを、メジャーで一周測る。</li><li>その長さを下で選ぶ。</li></ol>
+<label for="palm">手のひら周り <span id="pv"></span></label>
+<input type="range" id="palm" min="15" max="23" step="0.5" value="18.5">
+<div class="seg" id="hand" role="group" aria-label="手のタイプ"><button data-v="-1" aria-pressed="false">手がやわらかい</button><button data-v="0" aria-pressed="true">ふつう</button><button data-v="1" aria-pressed="false">骨がしっかり</button></div>
+</div>
+<div>
+<div class="res"><svg id="ring" viewBox="0 0 100 100" aria-hidden="true"></svg><div><div class="mute">おすすめの圏口（内径）</div><div class="big" id="out"></div></div></div>
+<p class="small">日本の通販で「内径」と書かれている数字が圏口です。表は一般的な目安なので、初めての一本は店頭での試着がいちばん確実。貴妃（楕円）は長径・短径の2つで表すため、別に考えます。</p>
+<p class="small"><b>通し方：</b>手に石けん水かハンドクリームを塗り、薄いビニール袋をかぶせて滑らせると通りやすくなります。下にタオルを敷いておくと安心。利き手でない左手に着ける人が多いです。</p>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="stones"><div class="wrap">
+<h2>色石・宝石</h2>
+<p class="lead">玉のほかにも、中国で人気の石はたくさんあります。中国語の名前は、通販やお店で探すときのキーワードとしてそのまま使えます。</p>
+<div class="grid3" id="stn"></div>
+</div></section>
+
+<section class="band" id="beads"><div class="wrap">
+<h2>数珠（手串）と「盤玩」</h2>
+<p class="lead">中国では数珠のブレスレットを「手串（ショウチュアン）」と呼びます。木の実や木の数珠を毎日手で触って、色と艶を育てる遊びが「盤玩（パンワン）」。育った艶は「包漿（バオジャン）」といいます。完成品を買って終わりではなく、自分で育てていく。日本ではあまり知られていない、中国らしい楽しみ方です。</p>
+<div class="pan">
+<svg id="pb" viewBox="0 0 100 100" role="img" aria-label="盤玩による数珠の色の変化のイメージ"></svg>
+<div>
+<div class="mat" id="mat" role="group" aria-label="素材"></div>
+<label for="mo">触った期間 <span id="mv"></span></label>
+<input type="range" id="mo" min="0" max="36" step="1" value="10">
+<div class="stage" id="st"></div>
+<p id="sd"></p>
+<p class="small">色の変化はイメージです。実際は素材の質、触る頻度、手の脂の量で大きく変わります。</p>
+</div>
+</div>
+<p class="lead" style="margin-top:28px">珠の数にも意味があります。108個は百八の煩悩で、日本のお数珠と同じ。18個は十八羅漢。房の付け根にある大きな「仏頭」は、日本の数珠の親玉にあたります。</p>
+<div class="grid3" id="wd"></div>
+</div></section>
+
+<section class="band alt" id="words"><div class="wrap">
+<h2>知っておくと話が通じる用語</h2>
+<p class="lead">中国のお店やライブ配信でよく聞く言葉です。</p>
+<table class="stack"><thead><tr><th>用語</th><th>中国語・読み</th><th>意味</th></tr></thead><tbody id="gl"></tbody></table>
+</div></section>
+
+<section class="band" id="buy"><div class="wrap">
+<h2>中国で買うときのチェックリスト</h2>
+<ul class="check" id="ck"></ul>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<b>出典と注記</b>
+<ul>
+<li>市場構成：中国珠宝玉石首饰行业协会（GAC）2024年報告の数値。<a href="https://news.jewellerynet.com/sc/jnanews/features/25602/011024-2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%8F%A0%E5%AE%9D%E5%B8%82%E5%9C%BA%E2%80%94%E2%80%94%E6%8C%91%E6%88%98%E4%B8%AD%E7%9A%84%E5%B1%95%E6%9C%9B">JNA誌の記事</a>、<a href="https://www.chyxx.com/industry/1224247.html">智研咨询の整理</a>による。資料により「翡翠」「玉石」と区分の表記が異なります。</li>
+<li>ライブ配信：<a href="https://news.ifeng.com/c/8YdwOjyzMMZ">新華網（2024年4月9日、瑞麗）</a>、<a href="https://m.thepaper.cn/baijiahao_29496612">四会発布（2024年11月29日）</a>、<a href="https://m.thepaper.cn/newsDetail_forward_33044263">澎湃新聞（2026年4月24日、瑞麗の取り締まり）</a>、<a href="https://www.huxiu.com/article/4067615.html">虎嗅（和田玉のライブ販売）</a>。25〜34歳の44%は『2021中国翡翠行业消费白皮书』の数値を報道が引用したもので、原本は未確認です。</li>
+<li>若い世代：<a href="https://news.jewellerynet.com/sc/jnanews/features/26582/082725-%E7%BF%A1%E7%BF%A0%E5%9C%A8%E5%A4%8D%E6%9D%82%E5%A4%9A%E5%8F%98%E7%9A%84%E7%8E%AF%E5%A2%83%E4%B8%AD%E7%A8%B3%E4%BD%8F%E4%BC%98%E5%8A%BF">JNA誌（中高級翡翠の需要）</a>、<a href="https://www.tmtpost.com/6454061.html">钛媒体（雍和宮の手串）</a>、<a href="https://www.huxiu.com/article/479014.html">虎嗅（00後とクルミ）</a>。</li>
+<li>和田玉の名称：中国国家標準 GB/T 16552「珠宝玉石 名称」。ヒスイの国石選定：日本鉱物科学会（2016年）。</li>
+<li>色見本・イラストはイメージです。産地の特徴や評価は一般的な傾向で、個体差があります。</li>
+</ul>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+let U=0;
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,t)=>{const A=hx(a),B=hx(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+const P=(cx,cy,rx,ry,a)=>[cx+rx*Math.cos(a*Math.PI/180),cy+ry*Math.sin(a*Math.PI/180)].map(v=>v.toFixed(1));
+const arc=(cx,cy,rx,ry,a1,a2)=>{const[p,q]=P(cx,cy,rx,ry,a1),[r,s]=P(cx,cy,rx,ry,a2);return`M${p} ${q}A${rx} ${ry} 0 0 1 ${r} ${s}`};
+const ell=(cx,cy,rx,ry)=>`M${cx-rx} ${cy}a${rx} ${ry} 0 1 0 ${2*rx} 0a${rx} ${ry} 0 1 0 ${-2*rx} 0Z`;
+function ring(c1,c2,o={}){
+  const id='g'+(U++),cx=o.cx||50,cy=o.cy||50,R=o.R||44,w=o.w||12,ry=o.oval?R*.8:R,ri=R-w,ryi=ry-w,m=(R+ri)/2,my=(ry+ryi)/2;
+  let nodes='';
+  for(let k=0;k<(o.nodes||0);k++){const a=k*360/o.nodes,[x1,y1]=P(cx,cy,ri,ryi,a),[x2,y2]=P(cx,cy,R,ry,a);nodes+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#000" stroke-opacity=".22" stroke-width="1.4"/>`}
+  return`<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs>
+<path d="${ell(cx,cy,R,ry)}${ell(cx,cy,ri,ryi)}" fill="url(#${id})" fill-rule="evenodd" fill-opacity="${o.op||1}"/>${nodes}
+<path d="${arc(cx,cy,m,my,200,262)}" stroke="#fff" stroke-opacity=".62" stroke-width="${(w*.22).toFixed(1)}" stroke-linecap="round" fill="none"/>
+<path d="${arc(cx,cy,m,my,25,115)}" stroke="#000" stroke-opacity=".18" stroke-width="${(w*.38).toFixed(1)}" stroke-linecap="round" fill="none"/>`};
+function grad(c1,c2,gl){const id='r'+(U++);return[id,`<radialGradient id="${id}" cx=".4" cy=".36" r=".72"><stop offset="0" stop-color="${mix(c1,'#ffffff',.4)}"/><stop offset=".45" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></radialGradient>`]}
+function beads(c1,c2,n=13,gl=.7){
+  const[id,g]=grad(c1,c2),R=33,b=R*Math.sin(Math.PI/n)*1.02;let s=`<defs>${g}</defs>`;
+  for(let k=0;k<n;k++){const a=k*360/n-90,[x,y]=P(50,50,R,R,a);s+=`<circle cx="${x}" cy="${y}" r="${b.toFixed(1)}" fill="url(#${id})" class="bd"/><ellipse cx="${(+x-b*.32).toFixed(1)}" cy="${(+y-b*.38).toFixed(1)}" rx="${(b*.28).toFixed(1)}" ry="${(b*.18).toFixed(1)}" fill="#fff" opacity="${gl}"/>`}
+  return s};
+function sphere(c1,c2){const[id,g]=grad(c1,c2);return`<svg viewBox="0 0 40 40" aria-hidden="true"><defs>${g}</defs><circle cx="20" cy="20" r="18" fill="url(#${id})"/><ellipse cx="14" cy="12" rx="5" ry="3" fill="#fff" opacity=".7"/></svg>`};
+
+/* market */
+const MK=[['金（ゴールド）',73],['玉（翡翠など）',13,1],['ダイヤモンド',6],['色石（カラーストーン）',3],['真珠',3],['その他',2]];
+$('#mkt').innerHTML=MK.map(([n,v,h])=>`<div class="row${h?' hi':''}"><span>${n}</span><i style="width:${v/73*100}%"></i><b>${v}%</b></div>`).join('');
+
+/* tray */
+const TR=[['羊脂白玉','和田玉','#hetian','r',['#fbf8ee','#dcd2b6']],['青白玉','和田玉','#hetian','r',['#e3e9d9','#aebba0']],['碧玉','和田玉','#hetian','r',['#5a9a68','#163f27']],['氷種','翡翠','#feicui','r',['#eef8f2','#9fd0b6'],.82],['陽緑','翡翠','#feicui','r',['#4fbf72','#0f6a35']],
+['南紅','瑪瑙','#stones','b',['#e0532f','#8e1d0d']],['緑松石','トルコ石','#stones','b',['#56c4bf','#167f86']],['阿卡','赤珊瑚','#stones','b',['#d01d24','#6a0508']],['金剛','菩提','#beads','b',['#b0643a','#4e1c0b']],['紫水晶','水晶','#stones','b',['#b38ddc','#5a2c90']]];
+$('#tray').innerHTML=TR.map(([n,s,h,t,c,op])=>`<a class="slot" href="${h}"><svg viewBox="0 0 100 100" aria-hidden="true">${t=='r'?ring(c[0],c[1],{op}):beads(c[0],c[1],13,.75)}</svg><b>${n}</b><small>${s}</small></a>`).join('');
+
+/* compare */
+const CMP=[['定番の宝飾','ダイヤモンド、真珠、プラチナ','金（純度の高い「足金」）と玉'],['天然石の選び方','誕生石や石の意味で選ぶ（パワーストーン）','産地・質・手触りで選び、長く着けて育てる'],['一生ものの贈り物','婚約指輪、真珠のネックレス','母や祖母から受け継ぐ玉のバングル、結婚の「三金」（金の指輪・ネックレス・イヤリング）'],['お守り','勾玉、お数珠、天然石のブレスレット','玉のバングル、本命年（年男・年女）の赤いもの、手串（数珠のブレスレット）'],['価値の物差し','ブランド、カラット、鑑別書','種水（透明感）、矿口（産地）、ひと目で良品と分かる「開門」か、そして持ち主との「縁」']];
+$('#cmp').innerHTML=CMP.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+const VS=[['鉱物','透閃石（ネフライト、軟玉）','ヒスイ輝石（ジェダイト、硬玉）'],['主な産地','新疆、青海、ロシア、韓国など','ミャンマー（流通品のほとんど）'],['見た目','しっとりした油脂光沢、半透明〜不透明','ガラス光沢、透明感と鮮やかな色'],['硬さ・強さ','モース硬度6〜6.5。繊維が絡み合い、粘り強く割れにくい','モース硬度6.5〜7。硬いが、ぶつけると割れることも'],['価値の軸','白さ、油性、きめ、産地、籽料かどうか','種水（透明感ときめ）、色、ムラのなさ'],['中国でのイメージ','文人の玉。数千年の歴史をもつ「本来の玉」','清朝の宮廷で大流行。華やかで資産性が高い'],['日本との縁','日本ではまだあまり知られていない','新潟・糸魚川のヒスイは日本の「国石」（2016年選定）']];
+$('#vs').innerHTML=VS.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+/* hetian colours, ore, mines */
+const HC=[['羊脂白','ようしはく','#fbf7ea','#e0d6bb'],['白玉','はくぎょく','#f3f3ea','#d8d8ca'],['青白玉','せいはくぎょく','#e1e7d6','#b3bfa3'],['青玉','せいぎょく','#a7b596','#6b7d5e'],['碧玉','へきぎょく','#52905f','#1b4a2e'],['墨玉','ぼくぎょく','#4c4f4b','#0f1110'],['黄玉','おうぎょく','#ecd9a2','#c6a656'],['糖玉','とうぎょく','#d39859','#8a4f22'],['青花','せいか','#eceee6','#363a36']];
+$('#hc').innerHTML=HC.map(([n,k,a,b])=>`<div class="chip"><i style="background:linear-gradient(135deg,${a} 35%,${b})"></i><b>${n}</b><span>${k}</span></div>`).join('');
+const ORE=[['籽料','しりょう',`<path d="M22 52c0-20 22-34 48-32s38 16 36 32-20 28-46 28-38-10-38-28z" fill="url(#o0)"/><path d="M78 26c14 4 26 14 26 26-6-4-16-6-26-4z" fill="#b8642c" opacity=".75"/>`,'川の中で長い年月転がされた天然の小石。きめが細かく油性が強い最上級。表面の色の皮（皮色）も楽しまれます。'],
+['山料','さんりょう',`<path d="M18 70l14-44 40-8 38 18 2 34-30 18-50-2z" fill="url(#o1)"/><path d="M32 26l40-8-6 24z" fill="#fff" opacity=".3"/>`,'山の鉱脈から掘り出した原石。角ばっていて大きな塊がとれるので、バングルの多くはこれ。'],
+['山流水','さんりゅうすい',`<path d="M20 64c-2-18 10-38 36-42s48 6 52 24-6 34-40 36-46-4-48-18z" fill="url(#o2)"/>`,'山から崩れ、川に運ばれる途中の石。角がとれかけた、山料と籽料の中間の存在。'],
+['戈壁料','ごびりょう',`<path d="M20 58c2-20 24-36 50-34s38 18 36 34-22 26-48 26-40-8-38-26z" fill="url(#o3)"/>${[[40,44],[56,38],[72,48],[50,62],[82,62],[64,70],[34,64]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.2" fill="#000" opacity=".2"/>`).join('')}`,'砂漠で風と砂に磨かれた石。表面に「汗毛孔」と呼ばれる細かなくぼみがあり、艶が強い。']];
+const OC=[['#f6f1e0','#cdbf98'],['#e9ebdd','#a9b49a'],['#f2eedf','#c4b996'],['#efe7cf','#b8a679']];
+$('#ore').innerHTML=ORE.map(([n,k,svg,d],i)=>`<div class="card ore"><svg viewBox="0 0 130 92" aria-hidden="true"><defs><linearGradient id="o${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${OC[i][0]}"/><stop offset="1" stop-color="${OC[i][1]}"/></linearGradient></defs><ellipse cx="64" cy="86" rx="46" ry="4" fill="#000" opacity=".12"/>${svg}</svg><b>${n}</b> <span class="small">${k}</span><p class="small" style="color:var(--ink)">${d}</p></div>`).join('');
+const MN=[['新疆・和田','<span lang="zh-CN">和田料</span>','崑崙山のふもと。最も油性が強いとされ、川から出る籽料は最高級品。'],['新疆・且末','<span lang="zh-CN">且末料</span>','青白〜白の山料が多く、茶色の糖色が混じる「糖白玉」で知られます。'],['新疆・若羌','<span lang="zh-CN">若羌料</span>','黄みを帯びた「黄口料」が特徴。'],['青海','<span lang="zh-CN">青海料</span>','透明感が強く、白い筋「水線」が見えることも。油性はやや弱めで手頃。'],['ロシア','<span lang="zh-CN">俄料</span>','白さが際立つ一方、少し乾いた質感。深緑の「俄碧」も人気。'],['韓国','<span lang="zh-CN">韩料</span>','黄緑や灰みを帯びた色。価格は手頃。'],['カナダ','<span lang="zh-CN">加拿大碧玉</span>','濃い緑の碧玉。黒い点が少ないほど上質。'],['貴州・羅甸','<span lang="zh-CN">罗甸玉</span>','陶磁器のような白「瓷白」。透明感は低め。']];
+$('#mine').innerHTML=MN.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+/* feicui */
+const LD=[['ガラス種','玻璃种',.08,'0px','ほぼ透明で、表面に光が浮かぶ最高級。'],['氷種','冰种',.42,'1px','氷のように澄んだ半透明。日本人に人気。'],['糯種','糯种',.72,'2px','もち米のようにやわらかく、ほんのり透ける。'],['豆種','豆种',.93,'3px','粒が見え、透明感は低め。手頃な価格帯。']];
+$('#lad').innerHTML=LD.map(([n,z,a,bl,d])=>`<div class="lv"><div class="see" style="--a:${a};--bl:${bl}"></div><div><b>${n} <span class="zh" lang="zh-CN">${z}</span></b>${d}</div></div>`).join('');
+const FC=[['帝王緑','ていおうりょく','#169a4c','#04461d'],['陽緑','ようりょく','#5bc47a','#1b7a3c'],['晴水','せいすい','#d3ecdc','#93c9ab'],['紫羅蘭','ラベンダー','#cdb9e6','#8e74bd'],['黄翡','おうひ','#e6c06a','#b0832a'],['紅翡','こうひ','#d06a40','#8a3216'],['墨翠','ぼくすい','#2a332e','#050806'],['飄花','ひょうか','#f1f7f3','#4fa596']];
+$('#fc').innerHTML=FC.map(([n,k,a,b])=>`<div class="chip"><i style="background:linear-gradient(135deg,${a} 35%,${b})"></i><b>${n}</b><span>${k}</span></div>`).join('');
+const ABC=[['A貨','天然のまま。表面にワックスを塗る程度。鑑定書では「翡翠」または「翡翠（A貨）」。'],['B貨','酸で漂白して樹脂を注入したもの。時間がたつと黄ばみ、もろくなります。鑑定書では「翡翠（処理）」。'],['C貨','染色したもの。B貨と組み合わせた「B+C」も。鑑定書では同じく「翡翠（処理）」。']];
+$('#abc').innerHTML=ABC.map(([n,d])=>`<div class="card"><b>${n}</b><p>${d}</p></div>`).join('');
+
+/* shapes */
+const J=['#cfe3d2','#5d9a72'];
+const SEC={c:r=>`<circle cx="122" cy="55" r="${r}" fill="url(#s$)"/>`,d:`<path d="M102 70H142C142 50 134 38 122 38S102 50 102 70Z" fill="url(#s$)"/>`,f:`<ellipse cx="122" cy="55" rx="24" ry="9" fill="url(#s$)"/>`};
+const SH=[['円条','yuántiáo','圆条',{w:13},SEC.c(15),'断面がまん丸の伝統型。材料をたくさん使うので、同じ質なら値段は高め。ころんとした存在感。'],
+['平安','píng’ān','平安镯',{w:12},SEC.d,'内側が平らで外側が丸い。肌に沿って着け心地がよく、今いちばんの定番。名前も「平安」で縁起がいい。'],
+['扁条・幅広','biǎntiáo','扁条・宽条',{w:17},SEC.f,'幅広で薄め。広い面で色や透明感を見せられるモダンな形。'],
+['美人','měirén','美人镯',{w:6},SEC.c(8),'細身で軽く華奢。日常づかいしやすく、重ね付けも楽しめる。'],
+['貴妃','guìfēi','贵妃镯',{w:11,oval:1},SEC.d,'楕円形で手首の形に沿うので、くるくる回りにくい。楊貴妃にちなむ名前。'],
+['竹節・彫り','zhújié','竹节・雕花',{w:13,nodes:12},SEC.c(15),'竹の節やねじり、彫刻入り。竹節は「節節高升（一歩ずつ上へ）」という縁起もの。']];
+$('#shp').innerHTML=SH.map(([n,p,z,o,sec,d],i)=>`<div class="card shape"><svg viewBox="0 0 160 110" aria-hidden="true">${ring(J[0],J[1],{...o,cx:52,cy:55,R:40})}<defs><linearGradient id="s${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${J[0]}"/><stop offset="1" stop-color="${J[1]}"/></linearGradient></defs>${sec.replace('$',i)}<line x1="96" x2="148" y1="${sec===SEC.f?65:72}" y2="${sec===SEC.f?65:72}" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="2 3"/></svg><div class="lab"><span>上から</span><span>断面</span></div><h4>${n} <span class="zh" lang="zh-CN">${z}</span></h4><p class="small" style="color:var(--ink)">${d}</p></div>`).join('');
+
+/* size calculator */
+let hand=0;
+function calc(){const x=+$('#palm').value,lo=Math.round(2*x+18+hand),hi=lo+2,d=(lo+hi)/2;
+  $('#pv').textContent=x.toFixed(1)+' cm';$('#out').innerHTML=`${lo}〜${hi}<small> mm</small>`;
+  const s=100/86,ri=d/2*s,w=9*s;$('#ring').innerHTML=ring('#e6eedd','#7fae8a',{R:ri+w,w})+`<line x1="${50-ri}" x2="${50+ri}" y1="50" y2="50" style="stroke:var(--ver)" stroke-width="1.2"/><circle cx="${50-ri}" cy="50" r="1.6" style="fill:var(--ver)"/><circle cx="${50+ri}" cy="50" r="1.6" style="fill:var(--ver)"/>`};
+$('#palm').addEventListener('input',calc);
+$('#hand').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hand=+b.dataset.v;for(const x of $('#hand').children)x.setAttribute('aria-pressed',x===b);calc()});
+calc();
+
+/* stones */
+const ST=[['南紅瑪瑙','なんこうめのう','南红玛瑙','nánhóng mǎnǎo',[['#ef7c3e','#b23f17','柿子紅'],['#d13a22','#7e1509','錦紅'],['#f8e0d6','#d27d63','氷飄']],'中国でここ十数年、いちばん勢いのある「中国の赤」。きめが細かく、とろりとした温かい赤が特徴で、色の呼び名だけで十種類以上あります。','雲南・保山（古くからの産地）、四川・涼山（2009年頃に大量発見。九口・聯合・瓦西などの矿口）、甘粛','日本ではまだほとんど知られていない石。カーネリアンより赤が深く、不透明でしっとりしています。','染めた瑪瑙やガラスの「南紅風」が多い。色が均一すぎるもの、極端に安いものは注意。'],
+['戦国紅瑪瑙','せんごくこうめのう','战国红玛瑙','zhànguóhóng mǎnǎo',[['#e8a43a','#b4561c',''],['#d8462b','#8a1d10',''],['#f3d68e','#c98f2f','']],'赤・黄・白がくっきりした縞を描く瑪瑙。戦国時代の装身具に似た石が使われていたことが名前の由来とされます。','遼寧・北票、河北・宣化','一点ごとに縞が違うので、ビーズより彫刻やペンダントで楽しむ人が多い石。','色の境目がにじんでいるものは染色の可能性。'],
+['トルコ石','トルコいし','绿松石','lǜsōngshí',[['#5ac7c3','#16858b','天藍'],['#83c08e','#3f8a52','緑系'],['#68b8bb','#245d63','鉄線入り']],'中国では「松石」とも呼ばれ、和田玉・岫玉・独山玉と並ぶ「四大名玉」のひとつ。硬く詰まった「高瓷」で、空のような青ほど評価が高くなります。','湖北・十堰（竹山・鄖西・鄖陽）が世界有数の産地。矿口では雲蓋寺・秦古などが有名。海外は米国スリーピングビューティー（2012年閉山）、イラン（ペルシャ）','12月の誕生石としておなじみ。ただ中国では、矿口によって値段がはっきり分かれます。','粉末を樹脂で固めた「再生」、樹脂をしみ込ませた「注膠」、染色が多い。鑑定書の「処理」表記を確認。'],
+['赤珊瑚','あかさんご','红珊瑚','hóng shānhú',[['#cc141e','#6e0508','阿卡'],['#f5a08b','#d15b4a','MOMO'],['#f0502f','#b0200f','沙丁']],'仏教の「七宝」のひとつで、魔除けの赤。中国の業界では日本語由来の呼び名が使われ、深い赤の「阿卡（アカ）」が最高級です。','阿卡・MOMO（桃）＝日本・台湾近海、沙丁＝地中海（サルデーニャ）、ほかにミッドウェーの深海珊瑚','高知の「土佐珊瑚」は中国でも憧れの的。日本近海の濃い赤は「牛血紅」と呼ばれ、高値で取引されます。','染めた竹珊瑚や樹脂、練り物に注意。種類によっては国際取引の規制対象です。'],
+['琥珀・蜜蠟','こはく・みつろう','琥珀・蜜蜡','hǔpò · mìlà',[['#f4b53c','#b8620c','金珀'],['#f6cc6e','#d68f1d','蜜蠟'],['#a42e14','#4a0d05','血珀']],'樹脂の化石。透明なものを琥珀、不透明でこっくりしたものを「蜜蠟」と呼び分けます。中国では蜜蠟の数珠やビーズが特に人気。','バルト海沿岸（主流）、ミャンマー（血珀）、ドミニカ（青く光る「藍珀」）','岩手県・久慈は日本最大の琥珀の産地。軽くて、冬でも肌に冷たくないのは玉にはない魅力。','小片を圧縮した「再生琥珀」、樹脂、若い樹脂のコーパルが紛れます。'],
+['玉髄','ぎょくずい','玉髓','yùsuǐ',[['#f4dc7a','#c99a26','金絲玉'],['#86d6b8','#2c9a7a','澳洲玉'],['#a7d8ea','#4b9cc0','藍玉髄']],'瑪瑙と同じ、目に見えないほど細かい石英の集まり。縞があれば瑪瑙、なければ玉髄と呼ぶのが一般的です。ほどよい透明感と手頃さで人気。','金絲玉＝新疆、黄龍玉＝雲南・龍陵、藍玉髄＝台湾、澳洲玉＝オーストラリア','澳洲玉は翡翠に似た明るい緑で、日本では「クリソプレーズ」の名で知られています。','名前に「玉」と付いても翡翠や和田玉とは別の石。同じ値段の物差しで比べないこと。'],
+['石英岩玉','せきえいがんぎょく','石英岩玉','shíyīngyán yù',[['#64b078','#2a6d3e','東陵玉'],['#f4f4ef','#cfcfc4','京白玉'],['#3fc06b','#0e7c37','馬来玉']],'石英の粒が集まった岩で、白・緑・黄などさまざま。硬くて丈夫、価格も手頃なので、入門用や日常づかいのバングル・数珠になります。','東陵玉（アベンチュリン）＝インドなど、京白玉＝北京周辺、密玉＝河南、貴翠＝貴州','東陵玉は日本でも「アベンチュリン」としてパワーストーン店の定番。','緑に染めた石英岩「馬来玉」は、翡翠の偽物の代表格。「翡翠」なのに安すぎるなら、まず疑ってください。'],
+['岫玉・独山玉','しゅうぎょく・どくざんぎょく','岫玉・独山玉','xiùyù · dúshānyù',[['#cfe091','#7e9a3b','岫玉'],['#e9eedd','#7f9a85','独山玉'],['#a9bfb0','#3e5f52','独山玉']],'どちらも「四大名玉」の仲間。岫玉は黄緑で透明感のある玉で、5000年以上前の紅山文化の玉器にも使われました。独山玉は一つの石に白・緑・紫などが混ざる多色の玉です。','岫玉＝遼寧・岫岩、独山玉＝河南・南陽','岫玉は手頃で、初めての玉のバングルに選ばれることも多い石。','岫玉は和田玉よりやわらかく傷がつきやすいので、ぶつけないように。'],
+['水晶','すいしょう','水晶','shuǐjīng',[['#c9a5e8','#6e3fa8','紫水晶'],['#faf2bd','#d1a52b','鈦晶'],['#f8ccd6','#d98799','粉晶']],'中国でも若い世代に「能量（パワー）手串」として人気。ルチル入りの「鈦晶」は金運、「粉晶」（ローズクォーツ）は恋愛運、紫水晶は知恵と、意味で選ぶ楽しみ方は日本と同じです。','江蘇・東海県は世界最大級の水晶の集散地。ブラジルやマダガスカルの原石が集まります。','山梨・甲府は日本の水晶研磨と宝飾の中心地。日本で人気のアクアマリン（海藍宝）やストロベリークォーツ（草莓晶）も、中国で定番の手串です。','ガラスや合成水晶も多く出回ります。極端に透明で内包物がまったくないものは確認を。']];
+$('#stn').innerHTML=ST.map(([n,k,z,p,sw,d,o,j,w])=>`<article class="card stone"><div class="sw">${sw.map(([a,b,l])=>`<figure>${sphere(a,b)}${l}</figure>`).join('')}</div><h3>${n}</h3><div><span class="zh" lang="zh-CN">${z}</span> <span class="py">${p}</span></div><p>${d}</p><dl><dt>産地・矿口</dt><dd>${o}</dd><dt>日本とのつながり</dt><dd>${j}</dd><dt class="w">注意</dt><dd>${w}</dd></dl></article>`).join('');
+
+/* panwan demo */
+const PM=[['金剛菩提','#c99563','#5a1608','#7a2a12'],['星月菩提','#f2ecd9','#b8692e','#c98a50'],['小葉紫檀','#c9472b','#2e0a10','#5a1a24']];
+let pm=0;
+const STG=[[0,'新品','ざらっとした素の状態。まだ艶はありません。'],[4,'色づきはじめ','うっすら色が濃くなり、手触りがなめらかに。'],[13,'艶が出はじめる','表面に薄い膜のような艶、「包漿」が見えてきます。'],[25,'育った数珠','深い色とガラスのような艶。世界に一つの自分の数珠です。']];
+function pan(){const m=+$('#mo').value,t=Math.min(1,m/30),[,a,b,c]=PM[pm],c1=mix(a,c,t),c2=mix(mix(a,'#000000',.25),b,t);
+  $('#pb').innerHTML=beads(c1,c2,14,.15+.7*t);$('#mv').textContent=m<12?m+' か月':(m/12).toFixed(m%12?1:0)+' 年';
+  const s=STG.filter(x=>m>=x[0]).pop();$('#st').textContent=s[1];$('#sd').textContent=s[2]};
+$('#mat').innerHTML=PM.map((p,i)=>`<button data-i="${i}" aria-pressed="${i==0}">${p[0]}</button>`).join('');
+$('#mat').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pm=+b.dataset.i;for(const x of $('#mat').children)x.setAttribute('aria-pressed',x===b);pan()});
+$('#mo').addEventListener('input',pan);
+pan();
+
+/* woods */
+const WD=[['金剛菩提','金刚菩提','jīngāng pútí','#b5653a','#5a210c','インドやネパールの木の実（ルドラクシャ）。表面の深い溝の筋の数「瓣」で呼び分け、5瓣がいちばん多く、4瓣や6瓣は少なめ。粒が小さく、形と瓣がそろったものほど高価です。','日本の数珠の素材「金剛菩提樹」と同じもの。豚毛ブラシで溝まで磨いて育てます。'],
+['星月菩提','星月菩提','xīngyuè pútí','#f0e8d2','#c9b48a','ヤシ科の植物の種。黒い点を「星」、くぼみを「月」に見立てた名前。最初は白く、触るうちに黄色から飴色へ変わります。','変化が分かりやすく、盤玩の入門にぴったり。'],
+['鳳眼菩提','凤眼菩提','fèngyǎn pútí','#c99a6a','#7a4a24','ネパール原産の木の実で、表面に鳳凰の目のような模様が並びます。チベット仏教の数珠によく使われます。','落ち着いた色で、男性の手串としても人気。'],
+['小葉紫檀','小叶紫檀','xiǎoyè zǐtán','#9b2f1f','#3a0c0a','インド南部の紫檀。切りたては赤橙色ですが、空気と手に触れるうちに黒みのある紫へ。木目に光る「金星」があると上等とされます。','紫檀は正倉院の宝物にも使われた、日本でも古くから珍重された木。'],
+['海南黄花梨','海南黄花梨','hǎinán huánghuālí','#d29a4e','#7a4316','海南島で育つ高級木材。明代の家具に使われ、木目に現れる「鬼臉（鬼の顔）」模様が珍重されます。数珠でも最高級クラス。','香りがよく、明るい黄金色から琥珀色へ深まります。'],
+['沈香','沉香','chénxiāng','#5a4632','#1f160d','樹脂がしみ込んだジンチョウゲ科の香木。水に沈むほど樹脂が多いものを「沈水」と呼び珍重します。体温でほのかに香ります。','香道の「伽羅」も沈香の最上品。香りの文化から、日本人にはなじみやすい素材。'],
+['崖柏','崖柏','yábǎi','#c58d55','#6b3f1b','四川・重慶の断崖に育つヒノキ科の木。長い年月でできた瘤や渦巻く木目、すっとした香りが好まれます。','香りはヒノキに近く、日本人にも親しみやすいはず。'],
+['橄欖核彫','橄榄核雕','gǎnlǎn hédiāo','#a8673a','#4e2410','カンラン（中国オリーブ）の種に、人物や舟、羅漢などを細かく彫った工芸品。蘇州の舟山村が産地として有名です。','根付のような細密工芸が好きな人に刺さる世界。'],
+['文玩クルミ','文玩核桃','wénwán hétao','#b98450','#5c3415','数珠ではありませんが盤玩の代表。形がそっくりな2個1組を手のひらで転がします。「獅子頭」「官帽」などの品種があり、二つがそろうほど高価。','手先の運動にもなると、中高年の男性に特に人気。']];
+$('#wd').innerHTML=WD.map(([n,z,p,a,b,d,j])=>`<article class="card wood"><div class="head">${sphere(a,b)}<div><h3>${n}</h3><span class="zh" lang="zh-CN">${z}</span> <span class="py">${p}</span></div></div><p>${d}</p><dl><dt>ひとこと</dt><dd>${j}</dd></dl></article>`).join('');
+
+/* glossary */
+const GL=[['種水','种水 zhǒngshuǐ','翡翠の透明感ときめの総合評価。「種がいい」は質がいいこと。'],['油性','油性 yóuxìng','和田玉の、脂を塗ったようなしっとりした艶。'],['籽料','籽料 zǐliào','川で磨かれた天然の小石の和田玉。最上級。'],['皮色','皮色 písè','籽料の表面についた色の皮。本物らしさの手がかりにもなる（染めた偽の皮もある）。'],['矿口','矿口 kuàngkǒu','採掘場所。同じ石でも矿口で質と値段が変わる。'],['圏口','圈口 quānkǒu','バングルの内径（mm）。'],['盤玩','盘玩 pánwán','手で触って数珠や玉の艶を育てること。'],['包漿','包浆 bāojiāng','盤玩や年月でできる表面の艶の膜。'],['起光・起膠','起光・起胶 qǐguāng','翡翠の表面に、とろりとした光が浮かんで見えること。'],['打灯','打灯 dǎdēng','ライトを当てて中を見ること。ライブ配信の定番。'],['開門','开门 kāimén','ひと目で本物・良品と分かること。'],['撿漏','捡漏 jiǎnlòu','掘り出し物を安く手に入れること。'],['証書','证书 zhèngshū','鑑定書。国の検査機関（NGTCなど）の番号は公式サイトで照会できる。']];
+$('#gl').innerHTML=GL.map(([a,b,c])=>{const[z,...p]=b.split(' ');return`<tr><td>${a}</td><td><span lang="zh-CN">${z}</span> <span class="py">${p.join(' ')}</span></td><td>${c}</td></tr>`}).join('');
+
+/* checklist */
+const CK=[['鑑定書を確認する','名称が「翡翠」「和田玉」になっているか、「処理」と書かれていないか。番号は発行機関のサイトで照会を。'],['「和田玉」＝新疆産とは限らない','産地は鑑定書では保証されません。気になるなら矿口を聞き、説明と値段が釣り合うかを見ます。'],['ライブ配信の「打灯」に注意','強いライトを当てると実物より透けて見えます。自然光での写真や動画も頼みましょう。'],['安すぎる翡翠は疑う','染めた石英岩（馬来玉）やB貨の可能性。相場の何分の一という値段にうまい話はありません。'],['持ち帰りの免税範囲','日本へ持ち込むとき、海外市価の合計が20万円を超える分は課税の対象になります。'],['規制のある素材','象牙、べっ甲（玳瑁）、一部の珊瑚や木材は国際取引の規制対象。買う前に持ち帰れるか確認を。'],['試着は低い位置で','バングルは床に落とすと割れます。店員さんに手伝ってもらい、テーブルの上で試しましょう。'],['迷ったら、まず手頃な一本から','青白玉の平安や、南紅・金剛菩提の手串は、価格と楽しさのバランスがよい入門編です。']];
+$('#lvs').innerHTML=`<defs><radialGradient id="spot"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="beam" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe6" stop-opacity=".75"/><stop offset="1" stop-color="#fffbe6" stop-opacity="0"/></linearGradient></defs><circle cx="96" cy="116" r="84" fill="url(#spot)"/><path d="M160 40L182 54L120 150L58 112Z" fill="url(#beam)"/><g transform="rotate(32 172 30)"><rect x="160" y="-8" width="24" height="44" rx="5" fill="#262b29"/><rect x="157" y="32" width="30" height="10" rx="3" fill="#4a514e"/><rect x="161" y="40" width="22" height="3" rx="1.5" fill="#fffbe6"/></g>`+ring('#f4fcf7','#86d1aa',{cx:96,cy:116,R:58,w:15,op:.88});
+$('#ck').innerHTML=CK.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
+for(const t of document.querySelectorAll('table.stack')){const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>c.dataset.l=h[i]||'')}
+}
+</script>
+</body>
+</html>
