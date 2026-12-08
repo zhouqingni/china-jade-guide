@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>中国の玉と数珠図鑑</title>
-<meta name="claude:search" content="中国で愛される玉・宝石・数珠を日本語で紹介するビジュアル図鑑。和田玉と翡翠の違い、今の中国で若い世代がライブ配信で玉を買う様子、バングルの形と圏口（内径）の目安計算、南紅瑪瑙・トルコ石・赤珊瑚・水晶などの色石、金剛菩提や小葉紫檀の盤玩を図で解説します。深い緑のビロードのトレイに並んだバングルと数珠、配信画面のスマホのイラストが目印のジュエリー入門ページ。">
+<meta name="claude:search" content="中国で愛される玉・宝石・数珠を日本語で紹介するビジュアル図鑑。和田玉と翡翠の違い、今の中国で若い世代がライブ配信で玉を買う様子、バングルの形と圏口（内径）の目安計算、南紅瑪瑙・トルコ石・赤珊瑚・水晶・シャコガイ・マンモスの牙などの色石と有機宝石、金剛菩提や小葉紫檀の盤玩を図で解説します。深い緑のビロードのトレイに並んだバングルと数珠、配信画面のスマホのイラストが目印のジュエリー入門ページ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
@@ -114,6 +114,9 @@ button:focus-visible{outline:2px solid var(--ver);outline-offset:2px}
 .stone .sw figure{margin:0;text-align:center;font-size:13px;color:var(--mute);line-height:1.3}
 .stone .sw svg{width:52px;height:52px;display:block;margin:0 auto 4px}
 .stone h3,.wood h3{margin:0;font-size:21px}
+.stone.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:0 32px}
+.org{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+@media(max-width:1100px){.org{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stone dl,.wood dl{margin:10px 0 0;font-size:15px}
 .stone dt,.wood dt{font-weight:700;font-size:13px;color:var(--jade);margin-top:10px}
 .stone dt.w{color:var(--ver)}
@@ -156,7 +159,7 @@ footer ul{padding-left:1.2em;margin:10px 0}
 .night .note b{color:#ffb3a1}
 @media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.calc,.pan,.tex,.check,.now{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.grid3,.grid2{grid-template-columns:minmax(0,1fr)}.hero .wrap{display:flex;flex-direction:column}.tray{order:2}.mk{order:3;margin-top:28px}.top{display:contents}.top>div:first-child{order:1}.slot small{display:none}.cap{order:2}.tex div{grid-template-columns:84px minmax(0,1fr)}.cab{width:84px}.res{grid-template-columns:88px minmax(0,1fr);gap:12px}.res svg{width:88px;height:88px}.big small{font-size:16px}.row{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 3em}
+@media(max-width:600px){.grid3,.grid2,.org,.stone.wide{grid-template-columns:minmax(0,1fr)}.hero .wrap{display:flex;flex-direction:column}.tray{order:2}.mk{order:3;margin-top:28px}.top{display:contents}.top>div:first-child{order:1}.slot small{display:none}.cap{order:2}.tex div{grid-template-columns:84px minmax(0,1fr)}.cab{width:84px}.res{grid-template-columns:88px minmax(0,1fr);gap:12px}.res svg{width:88px;height:88px}.big small{font-size:16px}.row{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 3em}
 table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute);font-weight:400}.stack td:first-child::before{display:none}}
 @media(prefers-reduced-motion:no-preference){.bd{transition:fill .35s}}
 </style>
@@ -278,6 +281,9 @@ table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{d
 <h2>色石・宝石</h2>
 <p class="lead">玉のほかにも、中国で人気の石はたくさんあります。中国語の名前は、通販やお店で探すときのキーワードとしてそのまま使えます。</p>
 <div class="grid3" id="stn"></div>
+<h3 id="organic">生き物から生まれた宝石</h3>
+<p class="lead">珊瑚・琥珀・シャコガイ・マンモスの牙は、鉱物ではなく生き物がつくった「有機宝石」。玉と同じく、中国では数珠に欠かせない素材ですが、保護や規制の対象になるものもあります。</p>
+<div class="org" id="org"></div>
 </div></section>
 
 <section class="band" id="beads"><div class="wrap">
@@ -315,6 +321,7 @@ table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{d
 <li>市場構成：中国珠宝玉石首饰行业协会（GAC）2024年報告の数値。<a href="https://news.jewellerynet.com/sc/jnanews/features/25602/011024-2024%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%8F%A0%E5%AE%9D%E5%B8%82%E5%9C%BA%E2%80%94%E2%80%94%E6%8C%91%E6%88%98%E4%B8%AD%E7%9A%84%E5%B1%95%E6%9C%9B">JNA誌の記事</a>、<a href="https://www.chyxx.com/industry/1224247.html">智研咨询の整理</a>による。資料により「翡翠」「玉石」と区分の表記が異なります。</li>
 <li>ライブ配信：<a href="https://news.ifeng.com/c/8YdwOjyzMMZ">新華網（2024年4月9日、瑞麗）</a>、<a href="https://m.thepaper.cn/baijiahao_29496612">四会発布（2024年11月29日）</a>、<a href="https://m.thepaper.cn/newsDetail_forward_33044263">澎湃新聞（2026年4月24日、瑞麗の取り締まり）</a>、<a href="https://www.huxiu.com/article/4067615.html">虎嗅（和田玉のライブ販売）</a>。25〜34歳の44%は『2021中国翡翠行业消费白皮书』の数値を報道が引用したもので、原本は未確認です。</li>
 <li>若い世代：<a href="https://news.jewellerynet.com/sc/jnanews/features/26582/082725-%E7%BF%A1%E7%BF%A0%E5%9C%A8%E5%A4%8D%E6%9D%82%E5%A4%9A%E5%8F%98%E7%9A%84%E7%8E%AF%E5%A2%83%E4%B8%AD%E7%A8%B3%E4%BD%8F%E4%BC%98%E5%8A%BF">JNA誌（中高級翡翠の需要）</a>、<a href="https://www.tmtpost.com/6454061.html">钛媒体（雍和宮の手串）</a>、<a href="https://www.huxiu.com/article/479014.html">虎嗅（00後とクルミ）</a>。</li>
+<li>シャコガイ・マンモス：<a href="https://www.bjnews.com.cn/detail/159374268115883.html">新京報（硨磲の売買と摘発）</a>、<a href="https://china.huanqiu.com/article/9CaKrnJQzrk">環球網（マンモス象牙の法的な位置づけ）</a>、<a href="https://wildlifejustice.org/?p=24998">Wildlife Justice Commission（ネット通販のマンモス象牙）</a>。</li>
 <li>和田玉の名称：中国国家標準 GB/T 16552「珠宝玉石 名称」。ヒスイの国石選定：日本鉱物科学会（2016年）。</li>
 <li>色見本・イラストはイメージです。産地の特徴や評価は一般的な傾向で、個体差があります。</li>
 </ul>
@@ -350,7 +357,7 @@ $('#mkt').innerHTML=MK.map(([n,v,h])=>`<div class="row${h?' hi':''}"><span>${n}<
 
 /* tray */
 const TR=[['羊脂白玉','和田玉','#hetian','r',['#fbf8ee','#dcd2b6']],['青白玉','和田玉','#hetian','r',['#e3e9d9','#aebba0']],['碧玉','和田玉','#hetian','r',['#5a9a68','#163f27']],['氷種','翡翠','#feicui','r',['#eef8f2','#9fd0b6'],.82],['陽緑','翡翠','#feicui','r',['#4fbf72','#0f6a35']],
-['南紅','瑪瑙','#stones','b',['#e0532f','#8e1d0d']],['緑松石','トルコ石','#stones','b',['#56c4bf','#167f86']],['阿卡','赤珊瑚','#stones','b',['#d01d24','#6a0508']],['金剛','菩提','#beads','b',['#b0643a','#4e1c0b']],['紫水晶','水晶','#stones','b',['#b38ddc','#5a2c90']]];
+['南紅','瑪瑙','#stones','b',['#e0532f','#8e1d0d']],['緑松石','トルコ石','#stones','b',['#56c4bf','#167f86']],['阿卡','赤珊瑚','#organic','b',['#d01d24','#6a0508']],['金剛','菩提','#beads','b',['#b0643a','#4e1c0b']],['紫水晶','水晶','#stones','b',['#b38ddc','#5a2c90']]];
 $('#tray').innerHTML=TR.map(([n,s,h,t,c,op])=>`<a class="slot" href="${h}"><svg viewBox="0 0 100 100" aria-hidden="true">${t=='r'?ring(c[0],c[1],{op}):beads(c[0],c[1],13,.75)}</svg><b>${n}</b><small>${s}</small></a>`).join('');
 
 /* compare */
@@ -408,8 +415,13 @@ const ST=[['南紅瑪瑙','なんこうめのう','南红玛瑙','nánhóng mǎn
 ['玉髄','ぎょくずい','玉髓','yùsuǐ',[['#f4dc7a','#c99a26','金絲玉'],['#86d6b8','#2c9a7a','澳洲玉'],['#a7d8ea','#4b9cc0','藍玉髄']],'瑪瑙と同じ、目に見えないほど細かい石英の集まり。縞があれば瑪瑙、なければ玉髄と呼ぶのが一般的です。ほどよい透明感と手頃さで人気。','金絲玉＝新疆、黄龍玉＝雲南・龍陵、藍玉髄＝台湾、澳洲玉＝オーストラリア','澳洲玉は翡翠に似た明るい緑で、日本では「クリソプレーズ」の名で知られています。','名前に「玉」と付いても翡翠や和田玉とは別の石。同じ値段の物差しで比べないこと。'],
 ['石英岩玉','せきえいがんぎょく','石英岩玉','shíyīngyán yù',[['#64b078','#2a6d3e','東陵玉'],['#f4f4ef','#cfcfc4','京白玉'],['#3fc06b','#0e7c37','馬来玉']],'石英の粒が集まった岩で、白・緑・黄などさまざま。硬くて丈夫、価格も手頃なので、入門用や日常づかいのバングル・数珠になります。','東陵玉（アベンチュリン）＝インドなど、京白玉＝北京周辺、密玉＝河南、貴翠＝貴州','東陵玉は日本でも「アベンチュリン」としてパワーストーン店の定番。','緑に染めた石英岩「馬来玉」は、翡翠の偽物の代表格。「翡翠」なのに安すぎるなら、まず疑ってください。'],
 ['岫玉・独山玉','しゅうぎょく・どくざんぎょく','岫玉・独山玉','xiùyù · dúshānyù',[['#cfe091','#7e9a3b','岫玉'],['#e9eedd','#7f9a85','独山玉'],['#a9bfb0','#3e5f52','独山玉']],'どちらも「四大名玉」の仲間。岫玉は黄緑で透明感のある玉で、5000年以上前の紅山文化の玉器にも使われました。独山玉は一つの石に白・緑・紫などが混ざる多色の玉です。','岫玉＝遼寧・岫岩、独山玉＝河南・南陽','岫玉は手頃で、初めての玉のバングルに選ばれることも多い石。','岫玉は和田玉よりやわらかく傷がつきやすいので、ぶつけないように。'],
-['水晶','すいしょう','水晶','shuǐjīng',[['#c9a5e8','#6e3fa8','紫水晶'],['#faf2bd','#d1a52b','鈦晶'],['#f8ccd6','#d98799','粉晶']],'中国でも若い世代に「能量（パワー）手串」として人気。ルチル入りの「鈦晶」は金運、「粉晶」（ローズクォーツ）は恋愛運、紫水晶は知恵と、意味で選ぶ楽しみ方は日本と同じです。','江蘇・東海県は世界最大級の水晶の集散地。ブラジルやマダガスカルの原石が集まります。','山梨・甲府は日本の水晶研磨と宝飾の中心地。日本で人気のアクアマリン（海藍宝）やストロベリークォーツ（草莓晶）も、中国で定番の手串です。','ガラスや合成水晶も多く出回ります。極端に透明で内包物がまったくないものは確認を。']];
-$('#stn').innerHTML=ST.map(([n,k,z,p,sw,d,o,j,w])=>`<article class="card stone"><div class="sw">${sw.map(([a,b,l])=>`<figure>${sphere(a,b)}${l}</figure>`).join('')}</div><h3>${n}</h3><div><span class="zh" lang="zh-CN">${z}</span> <span class="py">${p}</span></div><p>${d}</p><dl><dt>産地・矿口</dt><dd>${o}</dd><dt>日本とのつながり</dt><dd>${j}</dd><dt class="w">注意</dt><dd>${w}</dd></dl></article>`).join('');
+['水晶','すいしょう','水晶','shuǐjīng',[['#c9a5e8','#6e3fa8','紫水晶'],['#faf2bd','#d1a52b','鈦晶'],['#f8ccd6','#d98799','粉晶']],'中国でも若い世代に「能量（パワー）手串」として人気。ルチル入りの「鈦晶」は金運、「粉晶」（ローズクォーツ）は恋愛運、紫水晶は知恵と、意味で選ぶ楽しみ方は日本と同じです。','江蘇・東海県は世界最大級の水晶の集散地。ブラジルやマダガスカルの原石が集まります。','山梨・甲府は日本の水晶研磨と宝飾の中心地。日本で人気のアクアマリン（海藍宝）やストロベリークォーツ（草莓晶）も、中国で定番の手串です。','ガラスや合成水晶も多く出回ります。極端に透明で内包物がまったくないものは確認を。'],
+['シャコガイ（硨磲）','しゃこがい','砗磲','chēqú',[['#fbf9f2','#dcd6c4','白'],['#f7e8c0','#cfa957','金絲'],['#f2efe6','#bdb69e','玉化']],'熱帯のサンゴ礁にすむ大きな二枚貝の殻。仏典の「七宝」のひとつで、真っ白な珠は仏教の数珠として好まれてきました。長い年月で石のように変化したものは「玉化硨磲」と呼ばれます。','インド洋〜太平洋の熱帯のサンゴ礁。中国では海南島で加工が盛んでした','「七宝焼」の名のもとになった仏教の七宝に、硨磲も入っています。沖縄ではシャコガイを養殖し、食用にもしています。','野生のシャコガイはワシントン条約の対象で、中国でも国の保護動物。売買そのものが罪に問われることがあり、「玉化貝殻」などの別名で売られていることも。樹脂や貝の粉を固めた偽物も多く、旅先で買うのはおすすめしません。'],
+['マンモスの牙','マンモスのきば','猛犸象牙','měngmǎ xiàngyá',[['#f7f2e4','#d6c9a8','白'],['#c6dae7','#5f88a6','藍皮'],['#d4af84','#7c5632','茶皮']],'シベリアの永久凍土から掘り出される、絶滅したマンモスの牙。象牙と同じきめ細かく温かい白で、数珠や彫刻に使われます。地中の鉱物（藍鉄鉱）で表面が青く染まった「藍皮」は特に珍重されます。','ロシア・シベリア（サハ共和国など）','日本でも、象牙に代わる素材として印鑑や根付によく使われています。','マンモスはワシントン条約の対象外で、中国でも売買されていますが、法律上の扱いにはあいまいな部分も。違法な象牙を「マンモス」と偽る例があるので、鑑定書つきを選び、書類と一緒に保管を。']];
+const ORG=['赤珊瑚','琥珀・蜜蠟','シャコガイ（硨磲）','マンモスの牙'];
+const card=([n,k,z,p,sw,d,o,j,w])=>`<article class="card stone${n=='水晶'?' wide':''}"><div><div class="sw">${sw.map(([a,b,l])=>`<figure>${sphere(a,b)}${l}</figure>`).join('')}</div><h3>${n}</h3><div><span class="zh" lang="zh-CN">${z}</span> <span class="py">${p}</span></div><p>${d}</p></div><dl><dt>産地・矿口</dt><dd>${o}</dd><dt>日本とのつながり</dt><dd>${j}</dd><dt class="w">注意</dt><dd>${w}</dd></dl></article>`;
+$('#stn').innerHTML=ST.filter(x=>!ORG.includes(x[0])).map(card).join('');
+$('#org').innerHTML=ORG.map(n=>card(ST.find(x=>x[0]==n))).join('');
 
 /* panwan demo */
 const PM=[['金剛菩提','#c99563','#5a1608','#7a2a12'],['星月菩提','#f2ecd9','#b8692e','#c98a50'],['小葉紫檀','#c9472b','#2e0a10','#5a1a24']];
@@ -440,7 +452,7 @@ const GL=[['種水','种水 zhǒngshuǐ','翡翠の透明感ときめの総合�
 $('#gl').innerHTML=GL.map(([a,b,c])=>{const[z,...p]=b.split(' ');return`<tr><td>${a}</td><td><span lang="zh-CN">${z}</span> <span class="py">${p.join(' ')}</span></td><td>${c}</td></tr>`}).join('');
 
 /* checklist */
-const CK=[['鑑定書を確認する','名称が「翡翠」「和田玉」になっているか、「処理」と書かれていないか。番号は発行機関のサイトで照会を。'],['「和田玉」＝新疆産とは限らない','産地は鑑定書では保証されません。気になるなら矿口を聞き、説明と値段が釣り合うかを見ます。'],['ライブ配信の「打灯」に注意','強いライトを当てると実物より透けて見えます。自然光での写真や動画も頼みましょう。'],['安すぎる翡翠は疑う','染めた石英岩（馬来玉）やB貨の可能性。相場の何分の一という値段にうまい話はありません。'],['持ち帰りの免税範囲','日本へ持ち込むとき、海外市価の合計が20万円を超える分は課税の対象になります。'],['規制のある素材','象牙、べっ甲（玳瑁）、一部の珊瑚や木材は国際取引の規制対象。買う前に持ち帰れるか確認を。'],['試着は低い位置で','バングルは床に落とすと割れます。店員さんに手伝ってもらい、テーブルの上で試しましょう。'],['迷ったら、まず手頃な一本から','青白玉の平安や、南紅・金剛菩提の手串は、価格と楽しさのバランスがよい入門編です。']];
+const CK=[['鑑定書を確認する','名称が「翡翠」「和田玉」になっているか、「処理」と書かれていないか。番号は発行機関のサイトで照会を。'],['「和田玉」＝新疆産とは限らない','産地は鑑定書では保証されません。気になるなら矿口を聞き、説明と値段が釣り合うかを見ます。'],['ライブ配信の「打灯」に注意','強いライトを当てると実物より透けて見えます。自然光での写真や動画も頼みましょう。'],['安すぎる翡翠は疑う','染めた石英岩（馬来玉）やB貨の可能性。相場の何分の一という値段にうまい話はありません。'],['持ち帰りの免税範囲','日本へ持ち込むとき、海外市価の合計が20万円を超える分は課税の対象になります。'],['規制のある素材','象牙、べっ甲（玳瑁）、シャコガイ（硨磲）、一部の珊瑚や木材は国際取引の規制対象。買う前に持ち帰れるか確認を。'],['試着は低い位置で','バングルは床に落とすと割れます。店員さんに手伝ってもらい、テーブルの上で試しましょう。'],['迷ったら、まず手頃な一本から','青白玉の平安や、南紅・金剛菩提の手串は、価格と楽しさのバランスがよい入門編です。']];
 $('#lvs').innerHTML=`<defs><radialGradient id="spot"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="beam" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe6" stop-opacity=".75"/><stop offset="1" stop-color="#fffbe6" stop-opacity="0"/></linearGradient></defs><circle cx="96" cy="116" r="84" fill="url(#spot)"/><path d="M160 40L182 54L120 150L58 112Z" fill="url(#beam)"/><g transform="rotate(32 172 30)"><rect x="160" y="-8" width="24" height="44" rx="5" fill="#262b29"/><rect x="157" y="32" width="30" height="10" rx="3" fill="#4a514e"/><rect x="161" y="40" width="22" height="3" rx="1.5" fill="#fffbe6"/></g>`+ring('#f4fcf7','#86d1aa',{cx:96,cy:116,R:58,w:15,op:.88});
 $('#ck').innerHTML=CK.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
 for(const t of document.querySelectorAll('table.stack')){const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>c.dataset.l=h[i]||'')}
